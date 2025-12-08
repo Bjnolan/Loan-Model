@@ -68,6 +68,4 @@ if st.button("Evaluate Loan"):
 
   
 
-Result: The model receives REASON_DebtCon = 0 and REASON_HomeImp = 0, which correctly
-treats the unknown 'Vacation' input as "none of the known categories" (i.e., "Other").
-"""
+
