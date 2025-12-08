@@ -65,7 +65,6 @@ else:
     st.write("The prediction is: **Declined** 🚫")
 
 
-
   
 
 
