@@ -66,15 +66,7 @@ if st.button("Evaluate Loan"):
 
 
 
-        """
-What happens if the user enters a value not in the training data?
-
-Example: User enters REASON = 'Vacation', but the model only knows 'DebtCon' and 'HomeImp'.
-
-1. pd.get_dummies creates a new column: REASON_Vacation = 1.
-2. The code then adds the *known* columns: REASON_DebtCon = 0 and REASON_HomeImp = 0.
-3. The final filtering step *drops* the unknown REASON_Vacation column because it's not in the
-   model's expected feature list.
+  
 
 Result: The model receives REASON_DebtCon = 0 and REASON_HomeImp = 0, which correctly
 treats the unknown 'Vacation' input as "none of the known categories" (i.e., "Other").
