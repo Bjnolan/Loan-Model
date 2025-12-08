@@ -24,7 +24,7 @@ st.header("Enter Loan Applicant's Details")
 Requested_Loan_Amount = st.slider("Loan Amount (LOAN)", min_value=1000, max_value=2500000, step=1000)
 FICO_score = st.slider("Credit Score (FICO)", min_value=0.0, max_value=850.0, step=5.0)
 Monthly_Gross_Income = st.slider("Monthly Gross Income (MGI)", min_value=0.0, max_value=20000.0, step=1000.0)
-Monthly_Housing_Payment = st.selectbox("Monthly Housing Payment (MHP)",  min_value=0.0, max_value=50000.0, step=1000.0)
+Monthly_Housing_Payment = st.slider("Monthly Housing Payment (MHP)",  min_value=0.0, max_value=50000.0, step=1000.0)
 
 # Categorical inputs with options
 Lender = st.selectbox("Lender", ["A", "B", "C"])
