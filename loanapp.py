@@ -59,10 +59,10 @@ if st.button("Evaluate Loan"):
     prediction = model.predict(input_data_encoded)[0]
 
     # Display result
-    if prediction == 1:
-        st.write("The prediction is: **Declined** 🚫")
-    else:
-        st.write("The prediction is: **Approved** 💲")
+if prediction == 1:
+    st.write("The prediction is: **Approved** 💲")
+else:
+    st.write("The prediction is: **Declined** 🚫")
 
 
 
