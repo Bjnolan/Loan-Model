@@ -27,7 +27,6 @@ Monthly_Gross_Income = st.slider("Monthly Gross Income (MGI)", min_value=0.0, ma
 Monthly_Housing_Payment = st.slider("Monthly Housing Payment (MHP)",  min_value=0.0, max_value=50000.0, step=1000.0)
 
 # Categorical inputs with options
-Lender = st.selectbox("Lender", ["A", "B", "C"])
 Employment_Status = st.selectbox("Employment Status", ["full_time", "part_time"])
 
 # Create the input data as a DataFrame
@@ -36,7 +35,6 @@ input_data = pd.DataFrame({
     "FICO_score": [FICO_score],
     "Monthly_Gross_Income": [Monthly_Gross_Income],
     "Monthly_Housing_Payment": [Monthly_Housing_Payment],
-    "Lender": [Lender],
     "Employment_Status": [Employment_Status]
 })
 
