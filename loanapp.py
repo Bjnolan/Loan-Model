@@ -34,14 +34,13 @@ input_data = pd.DataFrame({
     "Requested_Loan_Amount": [Requested_Loan_Amount],
     "FICO_score": [FICO_score],
     "Monthly_Gross_Income": [Monthly_Gross_Income],
-    "Monthly_Housing_Payment": [Monthly_Housing_Payment],
-    "Lender": [Lender],
+    "Monthly_Housing_Payment": [Monthly_Housing_Payment],,
     "Employment_Status": [Employment_Status]
 })
 
 # --- Prepare Data for Prediction ---
 # 1. One-hot encode the user's input.
-input_data_encoded = pd.get_dummies(input_data, columns=['Lender', 'Employment_Status'])
+input_data_encoded = pd.get_dummies(input_data, columns=['Employment_Status'])
 
 # 2. Add any "missing" columns the model expects (fill with 0).
 model_columns = model.feature_names_in_
