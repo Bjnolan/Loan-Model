@@ -35,6 +35,7 @@ input_data = pd.DataFrame({
     "FICO_score": [FICO_score],
     "Monthly_Gross_Income": [Monthly_Gross_Income],
     "Monthly_Housing_Payment": [Monthly_Housing_Payment],
+    "Lender": [Lender],
     "Employment_Status": [Employment_Status]
 })
 
